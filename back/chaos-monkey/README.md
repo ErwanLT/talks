@@ -18,7 +18,7 @@ Dans ce talk, nous explorerons comment **Chaos Monkey for Spring Boot** permet d
   * le 20 novembre 2025 à Codeurs en Seine
   * le 28 novembre 2025 lors de la première édition du Devfest Lyon
   * [le 13 février 2026 à Touraine Tech](https://www.youtube.com/watch?v=bjDRvj5V4dU&list=PLLh1aYCogl4eIU0IabERKBrdvjbtapzhh&index=4)
-  * le 12 juin 2026 à devLille
+  * [le 12 juin 2026 à devLille](https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s)
 
 ### Plan :
 - présentation du chaos engineering
