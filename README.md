@@ -1,6 +1,6 @@
 # talks
 ## Back
-### Chaos Monkey
+### [Chaos Monkey](back/chaos-monkey)
 #### Résumé
 Les systèmes modernes sont de plus en plus complexes, distribués et imprévisibles. Face à cette réalité, une question se pose : **comment s’assurer que votre application peut survivre à l’inattendu ?**
 
@@ -17,7 +17,7 @@ Dans ce talk, nous explorerons comment **Chaos Monkey for Spring Boot** permet d
 - [Touraine Tech 2026](https://www.youtube.com/watch?v=bjDRvj5V4dU&list=PLLh1aYCogl4eIU0IabERKBrdvjbtapzhh&index=4)
 - [DevLille 2026](https://www.youtube.com/watch?v=gW3edlRSr4g&t=836s)
 
-### Apprivoisez le chaos dans Quarkus
+### [Apprivoisez le chaos dans Quarkus](back/goblin)
 #### Résumé
 Votre `@Fallback`, vous l'avez déjà vu se déclencher ? Pas dans un test avec un mock, mais en vrai, sous une vraie latence ?
 
@@ -35,7 +35,7 @@ Dans ce talk, nous verrons comment **Quarkus Goblin** permet de vérifier, dès 
 #### Références
 
 ## Story
-### Syndrome de l'imposteur
+### [Syndrome de l'imposteur](story/imposteur)
 #### Résumé
 Le syndrome de l'imposteur est un phénomène psychologique qui touche de nombreuses personnes, en particulier dans le domaine technologique. Il se manifeste par un sentiment d'illégitimité et de doute quant à ses compétences, malgré des réussites objectives.<br> Ce talk vise à explorer ce syndrome, ses causes et comment le surmonter pour en faire un tremplin vers la confiance en soi et la réussite professionnelle.
 
