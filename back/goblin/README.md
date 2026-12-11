@@ -9,6 +9,22 @@ Quarkus offre d'excellents mécanismes de résilience (`@Timeout`, `@Retry`, `@F
 ## Objectif
 Dans ce talk, nous verrons comment **Quarkus Goblin** permet de vérifier, dès la boucle de développement, que vos mécanismes de résilience tiennent réellement : injecter une panne choisie, observer le comportement du système, comparer avec l'attendu et corriger. Avec en démonstration la preuve, en 5 minutes, qu'un `@Timeout` et son `@Fallback` fonctionnent.
 
+## Plan
+1. La question qui fâche : votre @Fallback, l’avez-vous déjà vu se déclencher ? 
+2. Le chaos engineering 
+   - Définition, avantages et limites 
+   - Quatre temps : injecter, observer, comparer, corriger
+3. Le trou dans la raquette de Quarkus : une résilience déclarée, jamais éprouvée en local 
+4. Quarkus Goblin
+   - La promesse : zéro ligne de code modifiée, zéro artefact de chaos en production
+   - L’architecture : injection en entrée, sur la réponse et sur les appels sortants
+   - L’arsenal : performance et stabilité, corruption et contrat
+   - Les profils d’assaut : SLOW_FAILURE, INTERMITTENT, TIMEOUT…
+   - Le contrôle du rayon d’action : pourcentage de requêtes, packages, annotations
+5. La Dev UI : piloter, garder la trace des assauts et exporter un rapport
+6. Démo : prouver en 5 minutes qu’un `@Timeout` tient 
+7. Pour finir : un mécanisme de résilience se prouve, il ne se déclare pas
+
 ## Liens
 - [Documentation](https://docs.quarkiverse.io/quarkus-goblin/dev)
 - [GitHub](https://github.com/quarkiverse/quarkus-goblin)
