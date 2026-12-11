@@ -20,6 +20,7 @@ L'objectif de ce talk est de sensibiliser les participants au syndrome de l'impo
 - **Pittsburgh, 1995** : le braqueur au jus de citron, à l'origine des travaux de Dunning et Kruger.
 - **L'effet Dunning-Kruger** (Cornell, 1999) : les moins performants font mieux que 12 % des autres seulement, mais pensent faire mieux que 62 % d'entre eux.
 - **Deux biais en miroir** : l'aveuglement du débutant contre le fardeau de l'expert. Les deux ont la même racine, la difficulté à se situer avec justesse.
+- **Se situer avec justesse** : la matrice compétence réelle / confiance en soi. Le but n'est pas d'être en haut, mais sur la diagonale.
 - **Impact sur l'équipe** : une perte de valeur silencieuse, des décisions fragiles, et des idées les moins solides qui dominent l'espace.
 - **Le prix du doute** : ce que ça coûte (opportunités refusées, aide qu'on n'ose pas demander, surmenage) et d'où ça vient (causes personnelles, professionnelles, culturelles).
 
@@ -32,6 +33,7 @@ L'objectif de ce talk est de sensibiliser les participants au syndrome de l'impo
 - **Pour l'équipe** : des repères objectifs (critères de qualité, revues de code), du feedback structuré, et le droit de dire « je ne sais pas ».
 
 ### 6. Conclusion
+- **« Erwan n'était pas l'imposteur. »** : la chute façon Among Us.
 - Savoir faire est une compétence. Savoir se situer en est une seconde.
 
 ## Sources
